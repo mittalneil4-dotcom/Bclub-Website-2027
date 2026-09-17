@@ -27,7 +27,7 @@ interface Person {
 }
 
 const execTeam: Person[] = [
-  { name: "Manav Sanghvi", role: "Governor", photo: manavPhoto, email: "manavsanghavi17.24@kgpian.iitkgp.ac.in", linkedin: "https://www.linkedin.com/in/manavsanghavi17/" },
+  { name: "Manav Sanghavi", role: "Governor", photo: manavPhoto, email: "manavsanghavi17.24@kgpian.iitkgp.ac.in", linkedin: "https://www.linkedin.com/in/manavsanghavi17/" },
   { name: "Shravan Rao", role: "Governor", photo: shravanPhoto, email: "shravanrao232006@gmail.com", linkedin: "https://www.linkedin.com/in/s-shravan-rao-890b27324/" },
   { name: "Raghav Sharma", role: "Head Analytics", photo: raghavPhoto, email: "raghavfrombclub@gmail.com", linkedin: "https://www.linkedin.com/in/raghav--sharma-rs/" },
   { name: "Rihand Mishra", role: "Head Analytics", photo: rihandPhoto, email: "rihand.mishra3@gmail.com", linkedin: "https://www.linkedin.com/in/rihand-mishra/" },
