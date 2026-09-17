@@ -24,7 +24,7 @@ const BlogsPage = () => {
           <div className="text-center mb-16 animate-fade-up">
             <p className="text-primary font-body text-sm uppercase tracking-widest mb-3">Insights & Ideas</p>
             <h1 className="text-5xl md:text-7xl font-display font-bold mb-4">
-              Our <span className="accent-text">Blog</span>
+              Our <span className="accent-text">Blogs</span>
             </h1>
             <div className="section-divider mb-6" />
             <p className="text-foreground/60 font-body max-w-2xl mx-auto">
