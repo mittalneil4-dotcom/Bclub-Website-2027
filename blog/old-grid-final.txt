@@ -1,0 +1,14 @@
+deep_fake|img/df01.jpg|
+VALUATIONS 101  DCF Decoded|img/valuation00.jpg|
+private_jets|../plane.jpg|
+nuclear_industry|../nuclear.jpg|
+economic_implementation|../economy.jpg|
+oil|../oil.jpg|
+world_bank|../bank.png|
+Intro_to_economics|../blog/img/Economics.jpg|
+jayalalithaa|../demise.jpg|
+money|../money.jpg|
+subprime_lending|../lending.avif|
+brexit|../brexit.jpg|
+savetaxes|../tax.jpg|
+intoconsult|../consult.jpg|

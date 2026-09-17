@@ -1,0 +1,23 @@
+const src = './src/data/posts.ts';
+const code = fs.readFileSync(src, 'utf8');
+const slugRe = /slug:\s*'([^']+)'/g;
+const titleRe = /title:\s*'([^']+)'/g;
+const heroRe = /hero:\s*'([^']+)'/g;
+const slugs = [];
+const titles = [];
+const heroes = [];
+let m;
+while ((m = slugRe.exec(code))) slugs.push(m[1]);
+while ((m = titleRe.exec(code))) titles.push(m[1]);
+while ((m = heroRe.exec(code))) heroes.push(m[1]);
+console.log('CURRENT posts.ts COUNT: ' + slugs.length);
+console.log('');
+const heroCount = {};
+slugs.forEach((s, i) => {
+  const h = heroes[i] || '(none)';
+  heroCount[h] = (heroCount[h] || 0) + 1;
+  console.log(String(i + 1).padStart(2) + '. ' + s.padEnd(36) + ' | hero=' + h.padEnd(30) + ' | ' + (titles[i] || ''));
+});
+console.log('');
+console.log('--- heroes used more than once (duplicate picture) ---');
+Object.entries(heroCount).filter(([, n]) => n > 1).forEach(([h, n]) => console.log('  ' + h + '  x' + n));
