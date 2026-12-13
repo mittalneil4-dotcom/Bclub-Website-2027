@@ -34,8 +34,7 @@ const StatCard = ({ value, prefix = "", suffix = "", label, trigger, delay }: { 
       className="text-center group transition-all duration-700 hover:scale-110 cursor-pointer px-1 sm:px-4 py-6 rounded-lg hover:bg-primary/5"
       style={{ transitionDelay: `${delay}ms`, opacity: trigger ? 1 : 0, transform: trigger ? "translateY(0)" : "translateY(20px)" }}
     >
-      <div className="text-xl min-[360px]:text-2xl sm:text-5xl lg:text-4xl xl:text-5xl 2xl:text-6xl font-stat font-bold whitespace-nowrap accent-text mb-2 group-hover:drop-shadow-lg transition-all duration-300">
-        {prefix}{count.toLocaleString("en-IN")}{suffix}
+    <div className="text-xl min-[360px]:text-2xl sm:text-5xl lg:text-4xl xl:text-5xl font-stat font-bold whitespace-nowrap accent-text mb-2 group-hover:drop-shadow-lg transition-all duration-300">
       </div>
       <p className="text-foreground/60 font-body text-sm uppercase tracking-wider group-hover:text-primary group-hover:font-semibold transition-all duration-300">{label}</p>
     </div>
