@@ -15,7 +15,7 @@ import { ICC_REGISTRATION_OPEN } from "@/config";
 const typeLines = [
   "Indian Case Challenge, 2027",
   "Business Club, IIT Kharagpur",
-  "Coming Soon!",
+  "Now Live!",
 ];
 
 const TypedText = () => {
