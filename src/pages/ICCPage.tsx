@@ -66,7 +66,7 @@ const timeline: TimelineEntry[] = [
   {
     title: "GOLDEN YEAR",
     year: "2012",
-    copy: "The first ICC was held — started by the governing batch, inspired by an international case challenge in Germany.",
+    copy: "The first ICC was held - started by the governing batch, inspired by an international case challenge in Germany.",
   },
   {
     title: "INITIAL EXPANSION INTO NEW HORIZONS",
@@ -112,6 +112,11 @@ const timeline: TimelineEntry[] = [
     title: "ASCENT TO NEW SUMMITS",
     year: "2025",
     copy: "7200+ registrations reaching 3L+ individuals, ₹1.75L prize — billed as Asia's largest case competition.",
+  },
+  {
+    title: "REDEFINING EXCELLENCE",
+    year: "2026",
+    copy: "9,600+ registrations reaching 3L+ individuals, and a ₹5L prize pool - ICC 2026 marks another milestone in its journey as Asia's largest case competition.",
   },
 ];
 

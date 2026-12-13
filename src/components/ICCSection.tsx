@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 const stats = [
   { value: 9500, suffix: "+", label: "Participants" },
   { value: 55, suffix: "+", label: "International Teams" },
-  { value: 500000, label: "Prize (₹)" },
+  { value: 500000, prefix: "₹",label: "Prize" },
   { value: 650, suffix: "+", label: "Institutes" },
 ];
 
@@ -27,15 +27,15 @@ const useCountUp = (target: number, trigger: boolean, duration = 2000) => {
   return count;
 };
 
-const StatCard = ({ value, suffix = "", label, trigger, delay }: { value: number; suffix?: string; label: string; trigger: boolean; delay: number }) => {
+const StatCard = ({ value, prefix = "", suffix = "", label, trigger, delay }: { value: number; prefix?: string; suffix?: string; label: string; trigger: boolean; delay: number }) => {
   const count = useCountUp(value, trigger);
   return (
     <div
-      className="text-center group transition-all duration-700 hover:scale-110 cursor-pointer px-4 py-6 rounded-lg hover:bg-primary/5"
+      className="text-center group transition-all duration-700 hover:scale-110 cursor-pointer px-1 sm:px-4 py-6 rounded-lg hover:bg-primary/5"
       style={{ transitionDelay: `${delay}ms`, opacity: trigger ? 1 : 0, transform: trigger ? "translateY(0)" : "translateY(20px)" }}
     >
-      <div className="text-5xl md:text-6xl font-display font-bold accent-text mb-2 group-hover:drop-shadow-lg transition-all duration-300">
-        {count.toLocaleString()}{suffix}
+      <div className="text-xl min-[360px]:text-2xl sm:text-5xl lg:text-4xl xl:text-5xl 2xl:text-6xl font-stat font-bold whitespace-nowrap accent-text mb-2 group-hover:drop-shadow-lg transition-all duration-300">
+        {prefix}{count.toLocaleString("en-IN")}{suffix}
       </div>
       <p className="text-foreground/60 font-body text-sm uppercase tracking-wider group-hover:text-primary group-hover:font-semibold transition-all duration-300">{label}</p>
     </div>
@@ -71,7 +71,7 @@ const ICCSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8 md:gap-12">
           {stats.map((stat, i) => (
             <StatCard key={stat.label} {...stat} trigger={visible} delay={i * 150} />
           ))}

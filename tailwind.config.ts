@@ -16,6 +16,7 @@ export default {
       fontFamily: {
         display: ["Playfair Display", "serif"],
         body: ["Inter", "sans-serif"],
+        stat: ["Space Grotesk", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",
