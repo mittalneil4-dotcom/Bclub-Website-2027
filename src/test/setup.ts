@@ -1,5 +1,12 @@
 import "@testing-library/jest-dom";
 
+// jsdom has no ResizeObserver; Radix UI components (checkbox, etc.) need one.
+globalThis.ResizeObserver ??= class {
+  observe() {}
+  unobserve() {}
+  disconnect() {}
+};
+
 Object.defineProperty(window, "matchMedia", {
   writable: true,
   value: (query: string) => ({

@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import Index from "./pages/Index.tsx";
 import ICCPage from "./pages/ICCPage.tsx";
+import ICCRegisterPage from "./pages/ICCRegisterPage.tsx";
 import BlogsPage from "./pages/BlogsPage.tsx";
 import BlogPostPage from "./pages/BlogPostPage.tsx";
 import ModulesPage from "./pages/ModulesPage.tsx";
@@ -25,6 +26,7 @@ const App = () => (
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/icc" element={<ICCPage />} />
+            <Route path="/icc/register" element={<ICCRegisterPage />} />
             <Route path="/blogs" element={<BlogsPage />} />
             <Route path="/blogs/:slug" element={<BlogPostPage />} />
             <Route path="/modules" element={<ModulesPage />} />

@@ -10,6 +10,7 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
+import { ICC_REGISTRATION_OPEN } from "@/config";
 
 const typeLines = [
   "Indian Case Challenge, 2027",
@@ -169,9 +170,18 @@ const ICCPage = () => {
             with Kshitij, the annual Techno-management fest of IIT Kharagpur.
           </p>
           <div className="flex justify-center mt-10">
-            <span className="inline-flex items-center gap-2 px-8 py-3 border border-primary text-primary font-body font-sm uppercase tracking-widest opacity-80">
-              Registration Opens Soon
-            </span>
+            {ICC_REGISTRATION_OPEN ? (
+              <Link
+                to="/icc/register"
+                className="inline-flex items-center gap-2 px-8 py-3 bg-primary text-primary-foreground font-body text-sm uppercase tracking-widest hover:bg-primary/90 transition-all duration-300"
+              >
+                Register Now <ArrowRight size={16} />
+              </Link>
+            ) : (
+              <span className="inline-flex items-center gap-2 px-8 py-3 border border-primary text-primary font-body font-sm uppercase tracking-widest opacity-80">
+                Registration Opens Soon
+              </span>
+            )}
           </div>
         </div>
       </section>
