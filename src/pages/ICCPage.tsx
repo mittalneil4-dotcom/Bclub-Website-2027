@@ -138,7 +138,7 @@ const InfoCard = ({
         </div>
         <h3 className="text-xl font-display font-bold mb-2">{title}</h3>
         <span className="text-xs font-body uppercase tracking-wider text-primary">
-          Details Coming Soon
+          View Details
         </span>
       </button>
     </DialogTrigger>
@@ -225,16 +225,34 @@ const ICCPage = () => {
           </div>
           <div className="grid md:grid-cols-2 gap-6">
             <InfoCard icon={FileText} title="Format">
-              <p className="font-body text-foreground/70">
-                The competition format for ICC 2027 is being finalized and will be announced
-                shortly. Stay tuned for details.
-              </p>
+              <div className="max-h-[60vh] overflow-y-auto space-y-4 text-left">
+                <p>The event will be conducted in two stages.</p>
+
+                <h4 className="font-bold text-foreground">Stage 1: Prelims</h4>
+                <ul className="list-disc pl-5 space-y-2">
+                  <li>The preliminary problem statement will be sent to the participating teams once they register on the portal.</li>
+                  <li>The dates for registrations will be declared soon. All participants must strictly abide by them.</li>
+                  <li>The result of the prelims will be communicated through email, and the final list of qualified teams will be announced through Business Club, IIT Kharagpur's social media pages, after which we shall move to Stage 2.</li>
+                </ul>
+
+                <h4 className="font-bold text-foreground">Stage 2: Finals</h4>
+                <ul className="list-disc pl-5 space-y-2">
+                  <li>All the shortlisted teams shall receive the final case.</li>
+                  <li>The finalists would present their solution for the final case during Kshitij (tentatively the third week of January), 2027.</li>
+                  <li>Under no circumstances will a modification of team members be permitted, once the preliminary solution is submitted.</li>
+                </ul>
+              </div>
             </InfoCard>
             <InfoCard icon={ListChecks} title="Rules">
-              <p className="font-body text-foreground/70">
-                The rules for ICC 2027 are being finalized and will be announced shortly.
-                Stay tuned for details.
-              </p>
+              <ul className="max-h-[60vh] overflow-y-auto list-disc pl-5 space-y-2 text-left">
+                <li>Prior registration is mandatory for participation.</li>
+                <li>Each team must have at least 3 and at most 6 members.</li>
+                <li>Students from different colleges can be in the same team.</li>
+                <li>Both undergraduate and postgraduate students are allowed to participate.</li>
+                <li>Teams must mention the names of the members, their respective colleges and contact details on the first page of the report.</li>
+                <li>Plagiarism will not be tolerated.</li>
+                <li>All decisions made by the judges and Business Club, IIT Kharagpur will be final and binding.</li>
+              </ul>
             </InfoCard>
           </div>
         </div>
